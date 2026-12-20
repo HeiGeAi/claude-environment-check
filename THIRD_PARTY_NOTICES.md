@@ -1,10 +1,10 @@
 # 第三方资源与许可
 
-项目原创代码与手册内容采用 MIT。以下资源保留各自许可，并非将第三方库重新授权为 MIT。
+项目原创代码与手册内容采用 [MITNC-1.0](LICENSE)。下列资源保留各自许可。
 
 | 资源 | 用途 | 许可与来源 |
 | :--- | :--- | :--- |
-| HeiGe-Design Datum Signal | 新检测页视觉设定 | MIT，[原项目](https://github.com/HeiGeAi/HeiGe-Design) |
+| HeiGe-Design Datum Signal | 新检测页视觉设定 | MIT（引入时的版本），[原项目](https://github.com/HeiGeAi/HeiGe-Design) |
 | GSAP 及 ScrollTrigger | 原有手册交互动画 | Copyright 2008–2026 GreenSock，[Standard No Charge License](https://gsap.com/community/standard-license/) |
 | Lenis | 原有手册平滑滚动 | MIT，许可全文见 `licenses/Lenis-MIT.txt` |
 | Instrument Serif | 手册拉丁标题字体子集 | SIL OFL 1.1，全文见 `licenses/InstrumentSerif-OFL.txt` |
